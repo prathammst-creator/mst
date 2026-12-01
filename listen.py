@@ -77,4 +77,4 @@ try:
         else:
             print("No speech detected, nothing to speak.\n")
 except KeyboardInterrupt:
-    print("\nBye!")
+    print("\nByyee!")
